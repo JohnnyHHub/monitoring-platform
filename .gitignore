@@ -1,0 +1,21 @@
+# C++ build artifacts
+build/
+cmake-build-*/
+*.o
+*.out
+
+# Node.js
+node_modules/
+.next/
+dist/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+
+# Logs
+*.log
